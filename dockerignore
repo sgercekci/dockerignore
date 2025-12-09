@@ -1,0 +1,11 @@
+node_modules
+.git
+.gitignore
+Dockerfile*
+README.md
+*.log
+.vscode
+dist
+packages/**/node_modules
+packages/**/dist
+.env
